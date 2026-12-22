@@ -1,0 +1,189 @@
+{
+  "nodes": [
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s1",
+      "contributor": null,
+      "identity": "collected:nayak-strong-hyperlattice-birkhoff:1:s1",
+      "kind": "paper",
+      "label": "Theorem",
+      "lean_source": {
+        "revision": "85c46da0f9690e344c90806ae73b8257353526fa",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/85c46da0f9690e344c90806ae73b8257353526fa/D5/S0/Certificates/Algebra/NayakStrongHyperlatticeRefutation.lean#L395"
+      },
+      "lineage": "collected:nayak-strong-hyperlattice-birkhoff:s1",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "nayak-strong-hyperlattice-birkhoff",
+      "scope": "in_scope",
+      "statement": "On $L=\\{0<1<2\\}$ take minimum as meet and let $x\\star y=\\{\\max(x,y)\\}$ except that\n\\[\n 0\\star0=\\{0,1\\},\\qquad 0\\star1=1\\star0=\\{1,2\\}.\n\\]\nThis is a strong join hyperlattice in which $\\{1\\}$ and $L$ have no common lower bound in the Birkhoff order on convex subhyperlattices. Every smaller strong join hyperlattice has a lattice of convex subhyperlattices in this order.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Sharp counterexamples to Nayak et al.'s Birkhoff-order conjecture",
+      "toolchain": null,
+      "version": 1,
+      "work": "nayak-strong-hyperlattice-birkhoff"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s2",
+      "contributor": null,
+      "identity": "collected:nayak-strong-hyperlattice-birkhoff:1:s2",
+      "kind": "paper",
+      "label": "Lemma",
+      "lean_source": {
+        "revision": "85c46da0f9690e344c90806ae73b8257353526fa",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/85c46da0f9690e344c90806ae73b8257353526fa/D5/S0/Certificates/Algebra/NayakStrongHyperlatticeRefutation.lean#L395"
+      },
+      "lineage": "collected:nayak-strong-hyperlattice-birkhoff:s2",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "nayak-strong-hyperlattice-birkhoff",
+      "scope": "in_scope",
+      "statement": "The meet order of a finite strong join hyperlattice $L$ is a lattice. Its convex subhyperlattices are precisely the closed intervals, ordered by\n\\[\n [p,q]\\le_b[r,s]\\quad\\Longleftrightarrow\\quad p\\le r\\ \\text{and}\\ q\\le s .\n\\]",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Sharp counterexamples to Nayak et al.'s Birkhoff-order conjecture",
+      "toolchain": null,
+      "version": 1,
+      "work": "nayak-strong-hyperlattice-birkhoff"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s3",
+      "contributor": null,
+      "identity": "collected:nayak-strong-hyperlattice-birkhoff:1:s3",
+      "kind": "paper",
+      "label": "Proposition",
+      "lean_source": {
+        "revision": "85c46da0f9690e344c90806ae73b8257353526fa",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/85c46da0f9690e344c90806ae73b8257353526fa/D5/S0/Certificates/Algebra/NayakStrongHyperlatticeRefutation.lean#L395"
+      },
+      "lineage": "collected:nayak-strong-hyperlattice-birkhoff:s3",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "nayak-strong-hyperlattice-birkhoff",
+      "scope": "in_scope",
+      "statement": "Let $L$ be a finite strong join hyperlattice with $x\\star x=\\{x\\}$ for all $x$. If its meet order is a chain or has no chain of four distinct elements, then $(\\mathrm{CS}(L),\\le_b)$ is a lattice.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Sharp counterexamples to Nayak et al.'s Birkhoff-order conjecture",
+      "toolchain": null,
+      "version": 1,
+      "work": "nayak-strong-hyperlattice-birkhoff"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s4",
+      "contributor": null,
+      "identity": "collected:nayak-strong-hyperlattice-birkhoff:1:s4",
+      "kind": "paper",
+      "label": "Theorem",
+      "lean_source": {
+        "revision": "85c46da0f9690e344c90806ae73b8257353526fa",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/85c46da0f9690e344c90806ae73b8257353526fa/D5/S0/Certificates/Algebra/NayakStrongHyperlatticeRefutation.lean#L395"
+      },
+      "lineage": "collected:nayak-strong-hyperlattice-birkhoff:s4",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "nayak-strong-hyperlattice-birkhoff",
+      "scope": "in_scope",
+      "statement": "Let $L$ be a finite lattice with bottom $0$, top $t$ and join $\\vee$. The following are equivalent.\n\\begin{enumerate}\n\\item For every strong join hyperlattice on $L$ with the given meet, singleton diagonals $x\\star x=\\{x\\}$ and $x\\vee y\\le z$ for all $z\\in x\\star y$, the convex subhyperlattices form a lattice in Birkhoff order.\n\\item For every $c<t$, the interval $[0,c]$ is a chain.\n\\end{enumerate}",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Sharp counterexamples to Nayak et al.'s Birkhoff-order conjecture",
+      "toolchain": null,
+      "version": 1,
+      "work": "nayak-strong-hyperlattice-birkhoff"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s5",
+      "contributor": null,
+      "identity": "collected:nayak-strong-hyperlattice-birkhoff:1:s5",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "85c46da0f9690e344c90806ae73b8257353526fa",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/85c46da0f9690e344c90806ae73b8257353526fa/D5/S0/Certificates/Algebra/NayakStrongHyperlatticeRefutation.lean#L395"
+      },
+      "lineage": "collected:nayak-strong-hyperlattice-birkhoff:s5",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "nayak-strong-hyperlattice-birkhoff",
+      "scope": "in_scope",
+      "statement": "Among strong join hyperlattices with $x\\star x=\\{x\\}$ for all $x$, the smallest size for which the Birkhoff order of convex subhyperlattices fails to be a lattice is five.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Sharp counterexamples to Nayak et al.'s Birkhoff-order conjecture",
+      "toolchain": null,
+      "version": 1,
+      "work": "nayak-strong-hyperlattice-birkhoff"
+    }
+  ]
+}

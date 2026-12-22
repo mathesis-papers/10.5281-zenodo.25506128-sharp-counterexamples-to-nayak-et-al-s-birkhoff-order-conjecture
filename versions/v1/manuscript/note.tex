@@ -1,0 +1,126 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,booktabs,array}
+\usepackage[margin=1in]{geometry}
+\usepackage[colorlinks=true,allcolors=blue]{hyperref}
+\usepackage{xurl}
+\hypersetup{pdftitle={Sharp counterexamples to Nayak et al.'s Birkhoff-order conjecture},pdfauthor={Haobo Ma; Wenlin Zhang},pdfsubject={Strong join hyperlattices; CC BY 4.0}}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{conjecture}[theorem]{Conjecture}
+\newtheorem{example}[theorem]{Example}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\title{Sharp counterexamples to Nayak et al.'s Birkhoff-order conjecture}
+\author{Haobo Ma\\\small ChronoAI Pte Ltd, Singapore
+\and Wenlin Zhang\\\small National University of Singapore;\\\small ChronoAI Pte Ltd, Singapore}
+\date{20 December 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+We refute the conjecture of Nayak et al.\ (arXiv:2611.10526v1, \S5, p.~20) that the convex subhyperlattices of every strong join hyperlattice form a lattice in Birkhoff order. On a three-element chain, hyperjoin closure rules out every common lower bound of the middle singleton and the whole chain. The minimum size rises from three to five when each diagonal hyperjoin is a singleton. If in addition every output is an upper bound of both inputs, we characterize the finite lattices on which every such hyperjoin gives the lattice property.
+\end{abstract}
+
+\section{The conjecture}
+Nayak et al.~\cite[\S5, p.~20]{source} write, with $L$ denoting the carrier,
+\begin{quote}
+``Based on our observations, we have conjectured that $(\mathrm{CS}(L),\le_b)$ is a lattice for every strong hyperlattice.''
+\end{quote}
+Their Corollary~3.10 (p.~13) proves this for $P$-hyperlattices. Their Example~3.11 on the same page fails strongness. We give a strong counterexample in which two successive hyperjoins force a putative lower bound to contain an element too high for it.
+
+We use Definitions~1.1--1.3 of \cite[p.~3]{source}. A join hyperlattice has a nonempty carrier $L$, an associative, commutative and idempotent meet $\wedge$, and a commutative operation $x\star y$ with values in the nonempty subsets of $L$. Extend $\star$ to subsets by taking the union over input pairs, identifying an element with its singleton for this purpose. Extend meet pointwise in the same way. The hyperjoin is associative with this extension, contains $x$ on the diagonal, and satisfies $x\in x\wedge(x\star y)$ and $x\in x\star(x\wedge y)$. Strongness requires that $y\in x\star y$ implies $x\wedge y=x$. We use the meet order $x\le y$ if $x\wedge y=x$. In a strong join hyperlattice this is equivalent to $y\in x\star y$: the converse to strongness follows from the second absorption with arguments $y,x$.
+
+Write $\mathrm{CS}(L)$ for the nonempty subsets closed under meet and all hyperjoin outputs and convex in the meet order \cite[Definition~1.10, p.~4]{source}. In Birkhoff order, $A\le_b B$ means that each member of $A$ is below some member of $B$ and each member of $B$ is above some member of $A$ \cite[Proposition~3.1, p.~8]{source}.
+
+\section{The three-element chain}
+\begin{theorem}
+On $L=\{0<1<2\}$ take minimum as meet and let $x\star y=\{\max(x,y)\}$ except that
+\[
+ 0\star0=\{0,1\},\qquad 0\star1=1\star0=\{1,2\}.
+\]
+This is a strong join hyperlattice in which $\{1\}$ and $L$ have no common lower bound in the Birkhoff order on convex subhyperlattices. Every smaller strong join hyperlattice has a lattice of convex subhyperlattices in this order.
+\end{theorem}
+\begin{proof}
+Each hyperjoin contains the maximum, and every output is at least that maximum. Hence both absorptions and strongness hold, as do diagonal membership and commutativity. For associativity, every triple containing $2$ gives $\{2\}$ under any grouping. For triples in $\{0,1\}$ commutativity handles the constant triples. For $(0,0,1)$ the only groupings up to commutativity give
+\[
+(0\star0)\star1=(0\star1)\cup(1\star1)=\{1,2\}=(0\star1)\cup(0\star2)=0\star(0\star1).
+\]
+For $(0,1,1)$, $(0\star1)\star1=(1\star1)\cup(2\star1)=\{1,2\}$ and $0\star(1\star1)=0\star1=\{1,2\}$.
+
+Both $\{1\}$ and $L$ are convex subhyperlattices. A common lower bound $D$ must contain $0$, since $D\le_b L$ requires a member of $D$ below $0$. Closure at $(0,0)$ then gives $1\in D$ and closure at $(0,1)$ gives $2\in D$. This contradicts $D\le_b\{1\}$, which requires every member of $D$ to be at most $1$.
+
+For minimality, a one-element hyperlattice has only one nonempty subset. The meet order on two elements is a chain because the meet of the distinct elements is one of them. Write the chain as $0<1$. Its nonempty subsets satisfy $\{0\}\le_b\{0,1\}\le_b\{1\}$. The convex subhyperlattices form a nonempty subchain, hence have both bounds for every pair.
+\end{proof}
+
+\section{Singleton diagonals}
+An interval $[p,q]$ consists of the elements $x$ with $p\le x\le q$. Call it closed if it contains every hyperjoin of its members, in the sense of containing all outputs. Meet closure is automatic.
+
+\begin{lemma}\label{interval}
+The meet order of a finite strong join hyperlattice $L$ is a lattice. Its convex subhyperlattices are precisely the closed intervals, ordered by
+\[
+ [p,q]\le_b[r,s]\quad\Longleftrightarrow\quad p\le r\ \text{and}\ q\le s .
+\]
+\end{lemma}
+\begin{proof}
+Every nonempty subset closed under both operations has a least element by iterated meet. If $m$ is maximal in it and $x$ belongs to it, absorption gives an output of $m\star x$ above $m$. This output must be $m$, so strongness gives $x\le m$. Applied to $L$, this gives a top, and the meet of all upper bounds of a pair is its join. For a convex subset closed under both operations, the two extrema give the entire interval. The two clauses of Birkhoff order applied at $q$ and $r$ require the displayed inequalities, and $s$ and $p$ witness the clauses in reverse.
+\end{proof}
+
+\begin{proposition}\label{small}
+Let $L$ be a finite strong join hyperlattice with $x\star x=\{x\}$ for all $x$. If its meet order is a chain or has no chain of four distinct elements, then $(\mathrm{CS}(L),\le_b)$ is a lattice.
+\end{proposition}
+\begin{proof}
+All singletons are closed. It suffices to construct binary meets, since the top singleton bounds every pair above and we can meet all common upper bounds.
+
+For two closed intervals take $u$ to be the meet of their left endpoints and $v$ the meet of their right endpoints. Then $u\le v$. If $[u,v]$ is closed it is the desired meet by Lemma~\ref{interval}. On a chain, choose the largest $w\in[u,v]$ with $[u,w]$ closed, possible since $w=u$ qualifies. For any lower bound $[p,q]$, we have $p\le u$ and $q\le v$. If $q\ge u$, intersect $[p,q]$ with the input interval starting at $u$. Its right endpoint is at least $v$, so the intersection is $[u,q]$ and is closed. Hence $q\le w$, which also holds for $q<u$. This proves that $[u,w]$ is the meet.
+
+In the remaining case write $0,1$ for bottom and top. If $[u,v]$ is missing, it is neither a singleton nor the whole lattice. With no four-element chain it must be $[0,a]$ or $[a,1]$ for an intermediate point $a$. The latter would require both right endpoints to be $1$ and at least one left endpoint to equal $a$, making it an input. In the former case the only possible lower bound is $[0,0]$, which works.
+\end{proof}
+
+\section{Where an extra output destroys a meet}
+\begin{theorem}\label{criterion}
+Let $L$ be a finite lattice with bottom $0$, top $t$ and join $\vee$. The following are equivalent.
+\begin{enumerate}
+\item For every strong join hyperlattice on $L$ with the given meet, singleton diagonals $x\star x=\{x\}$ and $x\vee y\le z$ for all $z\in x\star y$, the convex subhyperlattices form a lattice in Birkhoff order.
+\item For every $c<t$, the interval $[0,c]$ is a chain.
+\end{enumerate}
+\end{theorem}
+\begin{proof}
+Assume (2). As in Proposition~\ref{small}, let $u,v$ be the meets of the left and right endpoints. For $v=t$, $[u,t]$ is closed by the upper bound assumption. Otherwise $[0,v]$ is a chain. Take the largest $w\in[u,v]$ with $[u,w]$ closed. If $[p,q]$ is a lower bound and $q\ge u$, then $[u,q]$ is closed since outputs stay in $[p,q]$ and are at least $u$. Thus $q\le w$ in this case and also when $q<u$. These exhaust the possibilities in $[0,v]$. Again $[u,w]$ is the meet, and the top singleton gives joins by finiteness.
+
+If (2) fails, choose incomparable $a,b$ with $c=a\vee b<t$. Use the given meet and set
+\[
+ x\star y=\begin{cases}
+ \{x\vee y,t\},& c\le x\vee y\text{ and }x\ne y,\\
+ \{x\vee y\},&\text{otherwise}.
+ \end{cases}
+\]
+Every output is an upper bound and the ordinary join occurs, giving strongness and both absorptions. Commutativity and the diagonal rule are immediate. Put $r=x\vee y$ and $s=r\vee z$. The left grouping gives $s$ and possibly $t$, with $t$ automatic when $s=t$. For $s<t$ the extra $t$ occurs exactly when $c\le s$ and the inputs are not all equal. Indeed, for $r\ne z$ the outer operation adds it precisely when $c\le s$. For $r=z$ we have $r=s$, so it must come from the inner operation, which adds it when $c\le s$ and $x\ne y$. Indeed $t\star z=\{t\}$. The symmetric description proves associativity.
+
+The intervals $[0,a]$ and $[0,b]$ are closed because all ordinary joins within either lie strictly below $c$. Both are lower bounds of $\{c\}$ and $L$. By the endpoint order a greatest lower bound would have to be $[0,c]$, yet $t\in a\star b$. This contradicts (1).
+\end{proof}
+
+\begin{corollary}\label{sharp}
+Among strong join hyperlattices with $x\star x=\{x\}$ for all $x$, the smallest size for which the Birkhoff order of convex subhyperlattices fails to be a lattice is five.
+\end{corollary}
+\begin{proof}
+A lattice on at most four elements either is a chain or contains no four-element chain. Proposition~\ref{small} applies without any restriction on off-diagonal outputs. For equality adjoin a new top $t$ to the Boolean square with atoms $a,b$ and old top $c$. The construction in Theorem~\ref{criterion} gives the claimed failure.
+\end{proof}
+
+\paragraph{Verification.} The Lean declaration \href{https://github.com/the-omega-institute/trureturing/blob/85c46da0f9690e344c90806ae73b8257353526fa/D5/S0/Certificates/Algebra/NayakStrongHyperlatticeRefutation.lean#L395}{\texttt{NayakStrongHyperlatticeRefutation.result}} refutes the conjecture in \texttt{Type 0} via the five-point pair $\{c\},L$ of Corollary~\ref{sharp}. The three-point example, sharp bounds and interval results have written proofs. Python checks both examples and enumerates strong tables through size three and singleton-diagonal tables at size four.
+
+\begin{thebibliography}{9}
+\bibitem{source} N Aishwarya Nayak, Bhargava K, Pallavi Panjarike, Kuncham Syam Prasad, Tapatee Sahoo, and Harikrishnan Panackal, \emph{On the structural aspects of Convex Subhyperlattices under different orders}, arXiv:2611.10526v1 (2026). \url{https://arxiv.org/abs/2611.10526v1}.
+\end{thebibliography}
+
+\smallskip
+\noindent\small Copyright \copyright\ 2026 Haobo Ma and Wenlin Zhang.
+Licensed under \href{https://creativecommons.org/licenses/by/4.0/}{Creative Commons Attribution 4.0 International (CC BY 4.0)}.
+\end{document}

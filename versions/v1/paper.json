@@ -1,0 +1,69 @@
+{
+  "files": {
+    "pdf": {
+      "bytes": 56784,
+      "matches_public": true,
+      "path": "paper.pdf",
+      "public_sha256": "6a29b921996f26bba61054d2c20d02e741d9e4b2de0092f2dd96907f42c44a82",
+      "sha256": "6a29b921996f26bba61054d2c20d02e741d9e4b2de0092f2dd96907f42c44a82"
+    },
+    "source": {
+      "bytes": 7403,
+      "matches_public": true,
+      "path": "source.archive",
+      "public_sha256": "ca11a9fb3d1620b110ece99b46a96137eb03c5e9b613dc503e35673237345b22",
+      "sha256": "ca11a9fb3d1620b110ece99b46a96137eb03c5e9b613dc503e35673237345b22"
+    }
+  },
+  "source_identity": "Mathesis public projection",
+  "work": {
+    "abstract_text": "We refute the conjecture of Nayak et al. (arXiv:2611.10526v1, §5, p. 20) that the convex subhyperlattices of every strong join hyperlattice form a lattice in Birkhoff order. On a three-element chain, hyperjoin closure rules out every common lower bound of the middle singleton and the whole chain. The minimum size rises from three to five when each diagonal hyperjoin is a singleton. If in addition every output is an upper bound of both inputs, we characterize the finite lattices on which every such hyperjoin gives the lattice property.",
+    "authors": [
+      {
+        "affiliation": "ChronoAI Pte Ltd, Singapore",
+        "name": "Haobo Ma"
+      },
+      {
+        "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+        "name": "Wenlin Zhang"
+      }
+    ],
+    "concept_doi": null,
+    "current_version": 1,
+    "doi": null,
+    "kind": "note",
+    "lean_source": {
+      "revision": "85c46da0f9690e344c90806ae73b8257353526fa",
+      "url": "https://github.com/the-omega-institute/trureturing/blob/85c46da0f9690e344c90806ae73b8257353526fa/D5/S0/Certificates/Algebra/NayakStrongHyperlatticeRefutation.lean#L395"
+    },
+    "license": "CC-BY-4.0",
+    "msc": [],
+    "pdf": {
+      "bytes": 56784,
+      "sha256": "6a29b921996f26bba61054d2c20d02e741d9e4b2de0092f2dd96907f42c44a82",
+      "url": "/api/v1/collected-papers/nayak-strong-hyperlattice-birkhoff/files/pdf?version=1"
+    },
+    "previous_version": null,
+    "publication": "public",
+    "published_on": "2026-12-21T22:31:58.939708307Z",
+    "record": "nayak-strong-hyperlattice-birkhoff",
+    "repository_name": "10.5281-zenodo.25506128-sharp-counterexamples-to-nayak-et-al-s-birkhoff-order-conjecture",
+    "source": {
+      "bytes": 7403,
+      "sha256": "ca11a9fb3d1620b110ece99b46a96137eb03c5e9b613dc503e35673237345b22",
+      "url": "/api/v1/collected-papers/nayak-strong-hyperlattice-birkhoff/files/source?version=1"
+    },
+    "title": "Sharp counterexamples to Nayak et al.'s Birkhoff-order conjecture",
+    "versions": [
+      {
+        "changelog": null,
+        "previous_version": null,
+        "published_on": "2026-12-21T22:31:58.939708307Z",
+        "revision": "1",
+        "version": 1,
+        "version_label": null
+      }
+    ],
+    "work": "nayak-strong-hyperlattice-birkhoff"
+  }
+}
